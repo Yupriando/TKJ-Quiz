@@ -27,7 +27,25 @@ This was my first game development project using Unity. Through this project, I 
 
 ## Screenshots
 
-(Add screenshots here)
+### Main Menu
+
+![Main Menu](Screenshots/Main%20Menu.jpeg)
+
+### Level Selection
+
+![Level Selection](Screenshots/Level%20Selection.jpeg)
+
+### Gameplay
+
+![Gameplay](Screenshots/Gameplay.jpeg)
+
+### Correct Answer Feedback
+
+![Correct Answer](Screenshots/Correct%20Answer.jpeg)
+
+### Completion Screen
+
+![Completion Screen](Screenshots/Completion%20Screen.jpeg)
 
 ## Author
 
