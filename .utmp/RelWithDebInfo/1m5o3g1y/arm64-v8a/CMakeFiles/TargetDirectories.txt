@@ -1,5 +1,0 @@
-D:/Unity Project/TKJ Quiz/.utmp/RelWithDebInfo/1m5o3g1y/arm64-v8a/CMakeFiles/edit_cache.dir
-D:/Unity Project/TKJ Quiz/.utmp/RelWithDebInfo/1m5o3g1y/arm64-v8a/CMakeFiles/rebuild_cache.dir
-D:/Unity Project/TKJ Quiz/.utmp/RelWithDebInfo/1m5o3g1y/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
-D:/Unity Project/TKJ Quiz/.utmp/RelWithDebInfo/1m5o3g1y/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
-D:/Unity Project/TKJ Quiz/.utmp/RelWithDebInfo/1m5o3g1y/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir
